@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TaskFlow | To-Do List</title>
+
+    <meta name="description" content="TaskFlow is a simple and beautiful task management application.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Header -->
+        <header class="topbar">
+            <div class="logo">
+                <div class="logo-icon">✓</div>
+                <span>TaskFlow</span>
+            </div>
+
+            <span class="top-label">MY PERSONAL WORKSPACE</span>
+        </header>
+
+        <!-- Welcome -->
+        <section class="welcome">
+            <div class="date-label" id="todayDate"></div>
+
+            <h1>Manage your day, <span>beautifully.</span></h1>
+
+            <p>
+                Stay organized, focus on what matters and get things done.
+            </p>
+        </section>
+
+        <!-- Statistics -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <div>
+                    <p>Total Tasks</p>
+                    <h2 id="totalCount">0</h2>
+                </div>
+                <div class="stat-icon icon-purple">▤</div>
+            </div>
+
+            <div class="stat-card">
+                <div>
+                    <p>Completed</p>
+                    <h2 id="completedCount">0</h2>
+                </div>
+                <div class="stat-icon icon-green">✓</div>
+            </div>
+
+            <div class="stat-card">
+                <div>
+                    <p>Pending</p>
+                    <h2 id="pendingCount">0</h2>
+                </div>
+                <div class="stat-icon icon-orange">◷</div>
+            </div>
+
+        </section>
+
+        <!-- Main Content -->
+        <main class="main-grid">
+
+            <section class="panel">
+
+                <h2 class="panel-heading">My Tasks</h2>
+
+                <p class="panel-description">
+                    Keep track of everything you need to accomplish.
+                </p>
+
+                <!-- Add Task -->
+                <form class="task-form" id="taskForm">
+
+                    <input
+                        type="text"
+                        class="task-input"
+                        id="taskInput"
+                        placeholder="What needs to be done today?"
+                        maxlength="150"
+                        required
+                    >
+
+                    <button class="add-btn" type="submit">
+                        + Add Task
+                    </button>
+
+                </form>
+
+                <!-- Filters and Search -->
+                <div class="task-toolbar">
+
+                    <div class="filters">
+
+                        <button class="filter-btn active" data-filter="all">
+                            All
+                        </button>
+
+                        <button class="filter-btn" data-filter="pending">
+                            Pending
+                        </button>
+
+                        <button class="filter-btn" data-filter="completed">
+                            Completed
+                        </button>
+
+                    </div>
+
+                    <input
+                        type="search"
+                        id="searchInput"
+                        class="search-input"
+                        placeholder="Search tasks..."
+                    >
+
+                </div>
+
+                <!-- Task List -->
+                <div class="task-list" id="taskList"></div>
+
+            </section>
+
+            <!-- Sidebar -->
+            <aside>
+
+                <section class="panel progress-panel">
+
+                    <h2 class="panel-heading">Your Progress</h2>
+
+                    <p class="panel-description">
+                        Every small step counts!
+                    </p>
+
+                    <div class="progress-circle" id="progressCircle">
+
+                        <div class="progress-inner">
+                            <strong id="progressNumber">0%</strong>
+                            <span>Completed</span>
+                        </div>
+
+                    </div>
+
+                    <p class="progress-note" id="progressMessage">
+                        Start adding tasks to see your progress.
+                    </p>
+
+                    <div class="mini-stats">
+
+                        <div>
+                            <p>Completed</p>
+                            <strong id="sideCompleted">0</strong>
+                        </div>
+
+                        <div>
+                            <p>Remaining</p>
+                            <strong id="sidePending">0</strong>
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <section class="tip-box">
+
+                    <h3>✦ A little reminder</h3>
+
+                    <p>
+                        You don't have to finish everything at once.
+                        Focus on one task at a time. Progress is progress,
+                        no matter how small!
+                    </p>
+
+                </section>
+
+            </aside>
+
+        </main>
+
+        <footer>
+            Designed with care | TaskFlow To-Do List Application
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
